@@ -1,1 +1,20 @@
-
+[
+  {
+    "id": "example-tools",
+    "name": "Example Tools",
+    "version": "1.0.0",
+    "description": "Пример расширения для CoolBrowser.",
+    "category": "tools",
+    "icon": "🧰",
+    "downloadUrl": "https://example.com/example-tools.zip"
+  },
+  {
+    "id": "example-dark",
+    "name": "Dark Mode",
+    "version": "1.0.0",
+    "description": "Пример расширения для оформления сайтов.",
+    "category": "appearance",
+    "icon": "🌙",
+    "downloadUrl": "https://example.com/dark-mode.zip"
+  }
+]
